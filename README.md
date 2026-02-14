@@ -8,3 +8,5 @@
 - 📫 Feel free to reach out by [email](mailto:paul.thiberville@gmail.com). I'd love to hear from you!  
 
 Thanks for stopping by! 🚀
+
+✨ P.S. Currently crafting moonlight-codex workflows for safer collaborations.
